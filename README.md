@@ -1,3 +1,6 @@
+## Project Structure
+
+```plaintext
 shortest-path-dijkstra/
 
 ├── README.md
@@ -17,3 +20,4 @@ shortest-path-dijkstra/
 │   ├── bfs_visualization.png
 │   ├── dijkstra_visualization.png
 │   └── runtime_comparison.png
+```
